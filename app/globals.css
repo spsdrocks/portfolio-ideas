@@ -1,15 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 :root {
-  --primary-color: #4C585B;
-  --secondary-color: #7E99A3;
-  --tertiary-color: #A5BFCC;
-  --quarterary-color: #F4EDD3;
+  --color-bg-primary: #4C585B;
+  --color-bg-secondary: #7E99A3;
+  --color-bg-tertiary: #A5BFCC;
 
-  /* --primary-color: #F1EFEC;
-  --secondary-color: #D4C9BE;
-  --tertiary-color: #123458;
-  --quarterary-color: #030303; */
+  --color-text-primary: #F7F7F7;
+  --color-text-secondary: #252B2C;
+
+  --shadow-primary: 0px 4px 6px rgba(0, 0, 0, 0.1);
+
+  --font-size-md: 1.2rem;
+  --font-size-lg: 1.5rem;
+  --font-size-xl: 2rem;
+
 }
 
 * {
@@ -20,18 +24,17 @@
   text-decoration: none;
   font-family: 'Poppins', sans-serif;
   z-index: 0;
-  /* Remove Scrollbar for Edge, Firefox */
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-/* Remove Scrollbar for Chrome, Safari, Opera */
-*::-webkit-scrollbar {
-  display: none;
 }
 
 body {
   width: 100vw;
   height: 100vh;
   background-color: var(--primary-color);
+}
+
+.container {
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow-primary);
+    background-color: var(--color-bg-secondary);
 }
