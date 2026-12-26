@@ -1,0 +1,37 @@
+/* Flexible container. Padding, radius and shadow come from inline custom
+   properties set by the component (rem-based tokens, nested radii calculated
+   in rem). Variants only change the background so nested levels step in tone. */
+.container {
+    display: flex;
+    gap: var(--spacing-sm);
+    min-width: 0;
+    padding: var(--container-padding);
+    border-radius: var(--container-radius);
+    box-shadow: var(--container-shadow);
+}
+
+/* Layout */
+
+.column {
+    flex-direction: column;
+}
+
+.row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Variants: pick the tone for each level so nested containers step in contrast */
+
+.primary {
+    background-color: var(--color-bg-secondary);
+}
+
+.secondary {
+    background-color: var(--color-bg-secondary);
+}
+
+.tertiary {
+    background-color: var(--color-bg-tertiary);
+}

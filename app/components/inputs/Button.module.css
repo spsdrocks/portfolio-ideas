@@ -1,0 +1,91 @@
+.wrapper {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+/* Base button */
+.button {
+    --btn-bg: var(--color-primary);
+    --btn-fg: white;
+    --btn-border: transparent;
+    --btn-bg-hover: var(--color-primary-light);
+    --btn-fg-hover: var(--color-primary-dark);
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    border: 0.125em solid var(--btn-border);
+    background-color: var(--btn-bg);
+    color: var(--btn-fg);
+    font-family: var(--font-family);
+    font-size: inherit;
+    line-height: 1.2;
+    outline: 0.125em solid transparent;
+    outline-offset: 0.125em;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                scale 0.3s ease,
+                outline-color 0.3s ease;
+}
+
+.button:hover:not(:disabled) {
+    background-color: var(--btn-bg-hover);
+    color: var(--btn-fg-hover);
+}
+
+.button:active:not(:disabled) {
+    scale: 0.95;
+}
+
+.button:focus-visible {
+    outline-color: var(--color-primary);
+}
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Loading (the button is also disabled while loading) */
+
+.button.loading:disabled {
+    opacity: 0.8;
+    cursor: progress;
+}
+
+/* Error message. The zero width keeps a long message from widening the
+   wrapper; it wraps to the button's width instead. */
+
+.error {
+    width: 0;
+    min-width: 100%;
+    margin: 0;
+    color: var(--color-error);
+    font-family: var(--font-family);
+    font-size: 0.75em;
+    text-align: center;
+}
+
+/* Variants */
+
+/* .primary needs no rules: the base class already uses the primary colors. */
+
+.secondary {
+    --btn-bg: var(--color-bg-primary);
+    --btn-fg: var(--color-primary);
+    --btn-border: var(--color-primary);
+    --btn-bg-hover: var(--color-primary);
+    --btn-fg-hover: white;
+}
+
+.tertiary {
+    --btn-bg: var(--color-bg-secondary);
+    --btn-fg: var(--color-primary);
+    --btn-bg-hover: var(--color-primary);
+    --btn-fg-hover: white;
+}

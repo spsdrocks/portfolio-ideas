@@ -1,0 +1,23 @@
+* {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--color-text-primary);
+}
+
+main {
+    background-color: var(--color-bg-primary);
+}
+
+main {
+    background-color: black;
+}
+
+section {
+    background-color: var(--color-bg-primary);
+}

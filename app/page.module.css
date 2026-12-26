@@ -1,16 +1,21 @@
 .homePage {
-    width: 100%;
-    height: 100%;
-    overflow-y: auto;
-    background-color: var(--color-bg-primary);
-    padding: 5rem;
-    display: flex;
-    gap: 3rem;
+    min-height: 100vh;
 }
 
-@media(max-width: 768px) {
-    .homePage {
+.profile {
+    margin: 0 auto;
+    min-height: 100vh;
+    max-width: 1200px;
+    padding: 5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    .profile {
         flex-direction: column;
-        padding: 2rem;
+        align-items: stretch;
+        padding: var(--spacing-lg);
     }
 }

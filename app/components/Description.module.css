@@ -1,8 +1,5 @@
 .description {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    color: var(--color-text-secondary);
+    gap: var(--spacing-md);
 }
 
 .description h1 {
@@ -15,13 +12,12 @@
     line-height: 1.6;
 }
 
-@media(max-width: 768px) {
+@media (max-width: 768px) {
     .description h1 {
-        align-items: center;
         text-align: center;
     }
 
     .description p {
-        font-size: var(--font-size-md);
+        font-size: var(--font-size-base);
     }
 }
